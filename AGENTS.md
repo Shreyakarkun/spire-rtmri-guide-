@@ -7,5 +7,6 @@ When answering questions about SPIRE Lab (IISc) real-time MRI (rt-MRI) speech re
    - `02_annotation_ui_and_video_guide.md`
    - `03_prior_intern_projects_index.md`
    - `04_publications.md`
+   - `05_lab_templates.md`
 2. Cite sources exclusively by **document title, author, venue/year, video timestamp, or bare filename** — never print or reveal host local filesystem paths.
-3. Bundled demo media (`Annotation.mp4`, `Demo_video.mp4`, and sample `.jpg` frames) live in `.agents/plugins/spire-rtmri-guide/skills/rtmri-kb/resources/demo_media/`.
+3. Bundled demo media (`Annotation.mp4`, `Demo_video.mp4`, and sample `.jpg` frames) live in `.agents/plugins/spire-rtmri-guide/skills/rtmri-kb/resources/demo_media/`, and official lab templates (`poster/`, `presentation/`, `thesis/`) live in `.agents/plugins/spire-rtmri-guide/skills/rtmri-kb/resources/templates/`.

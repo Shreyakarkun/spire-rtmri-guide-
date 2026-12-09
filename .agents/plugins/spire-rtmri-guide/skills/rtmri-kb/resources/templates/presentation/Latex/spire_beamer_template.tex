@@ -1,0 +1,193 @@
+\documentclass[xcolor=dvipsnames]{beamer}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%5
+				  % STYLE FORMATTING BEGINS %
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% DO NOT MODIFY %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\usetheme{CambridgeUS}
+\usetheme{Antibes}
+\usecolortheme{beaver}
+
+\setbeamercolor{structure}{fg=burntumber}
+\setbeamercolor*{title}{bg=burntumber,fg=white}
+\setbeamercolor{section in head/foot}{bg=burlywood!60}
+\setbeamercolor{frametitle}{fg=sienna,bg=burlywood!60}
+\setbeamercolor{block body}{bg=burlywood!35}
+ \setbeamercolor{background canvas}{bg=burlywood!25}
+\setbeamercolor{section in head/foot}{fg=black}
+\setbeamercolor{normal text}{fg=rosewood}
+\setbeamercolor{author in head/foot}{fg=white,bg=mahogany}
+\setbeamercolor{block title}{bg=burntumber,fg=white}
+
+\usepackage{color} % This is the package for including colors.
+\usepackage{graphics} % This is the package for including the pictures
+\usepackage{tikz} % I used this package for including the lab logo on top of every slide
+\usepackage{movie15} % This is the package for including videos
+\usepackage[absolute,overlay]{textpos} % This package to insert textblocks
+
+% DEFINE COLORS
+%dark colors
+\definecolor{burntumber}{rgb}{0.54, 0.2, 0.14}
+\definecolor{sienna}{rgb}{0.53, 0.18, 0.09} 
+\definecolor{rosewood}{rgb}{0.4, 0.0, 0.04}
+% light colors
+\definecolor{burlywood}{rgb}{0.87, 0.72, 0.53}
+\definecolor{mahogany}{rgb}{0.75, 0.25, 0.0}
+
+% TO INSERT PAGE NUMBERS
+\setbeamertemplate{footline}
+    {\begin{beamercolorbox}[sep=1ex]{title in head/foot}
+   \rlap{{SPIRE LAB, IISc, Bangalore}}\hfill\llap{\insertframenumber}%
+      \end{beamercolorbox}
+}
+
+\usefonttheme{professionalfonts}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+			      % MODIFY ONLY TITLE, AUTHOR AND DATE %
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\title[] {Template for the SPIRE Lab \LaTeX\  beamer presentation}
+ 	  \author[]{ \textcolor{mahogany}{Author 1, Author 2, etc}} %% Put in your name here
+	  \institute[]{\textbf{\textcolor{burntumber}{SPIRE LAB}\\
+	   \textcolor{burntumber}{Electrical Engineering,} \\ 
+	   \textcolor{burntumber}{Indian Institute of Science (IISc), Bangalore, India}} \\
+	  \vspace{10mm} \includegraphics[trim= {0cm 0.9cm 0cm 0cm}, clip=true, width=1.5cm,height=1cm,keepaspectratio]{spire_logo.png}
+	  \hspace*{4cm} \includegraphics[width=1.7cm,height=1cm,keepaspectratio]{iisc_logo.png}
+	  \hspace*{4cm} \includegraphics[width=1.7cm,height=1cm,keepaspectratio]{ee.png}}%}
+\date{\textcolor{mahogany}{$1$ January $2017$}} %% Change the date
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% THIS IS TO BRING UP THE LIST OF SECTIONS BEFORE EVERY SECTION STARTS
+\AtBeginSection[]
+{
+  \begin{frame}<beamer>
+    \frametitle{Section \thesection}
+    \tableofcontents[currentsection]
+  \end{frame}
+}
+
+%% THE DOCUMENT BEGINS HERE
+
+\begin{document}
+\maketitle 
+
+% THIS IS TO INCLUDE THE LAB LOGO ON TOP OF EVERY SLIDE
+\addtobeamertemplate{frametitle}{}{%
+\begin{tikzpicture}[remember picture,overlay]
+ \node[anchor=north east,yshift=-25pt] at (current page.north east)  {\includegraphics[height=0.95cm,keepaspectratio]{spire_logo.png}};
+\end{tikzpicture}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%5
+				    % STYLE FORMATTING ENDS %
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%% BEGIN YOUR PRESENTATION HERE %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\section{Introduction} %specify the section name
+
+\begin{frame} % begin frame = begin slide
+\frametitle{Introduction}
+Here, is the lab template with a few examples that I included.
+In this presentation, you will know how to write a list, use blocks, 
+learn to insert pitcures and videos in the \LaTeX\  beamer.
+You don't have to modify too much. Just rewrite the text and put in your
+images to have your own beamer presentation.
+For more information, visit:
+\url{http://web.mit.edu/rsi/www/pdfs/beamer-tutorial.pdf}\\
+or \\
+\url{https://www.uncg.edu/cmp/reu/presentations/Charles\%20Batts\%20-\%20Beamer\%20Tutorial.pdf}
+\end{frame}% end frame =end slide
+
+
+
+\section{Points with numbering} %specify the section name
+
+\begin{frame} % begin frame = begin slide
+\frametitle{Some random stuff}
+This is how you write points in \textcolor{red}{with numbering}
+ \begin{enumerate} % for a list of points with numbering
+  \item This is my first point.
+  \item This is my second point.
+  \item This is my third point.
+ \end{enumerate}
+\end{frame}% end frame =end slide
+
+
+\section{Points without numbering}
+
+\begin{frame} % begin frame = begin slide
+\frametitle{Some other random stuff}
+This is how you write points in \textcolor{blue}{without numbering}
+ \begin{itemize} % for a list of points with numbering
+  \item This is my first point.
+  \item This is my second point.
+  \item This is my third point.
+ \end{itemize}
+\end{frame}% end frame =end slide
+
+
+\section{How to write in blocks}%specify the section name
+
+\begin{frame}% begin frame = begin slide
+\frametitle{Some more random stuff}
+You can write stuff in blocks 
+\begin{block}{Block title 1} % to write points in a separate block. You can have no block title by using: \begin{block}{}
+\begin{itemize}
+ \item Point 1
+ \item Point 2
+ \item Point 3
+\end{itemize}
+\end{block}
+You can write stuff in a block without title too:
+\begin{block}{}
+\begin{enumerate}
+ \item Point 1
+ \item Point 2
+ \item Point 3
+\end{enumerate}
+\end{block}
+\end{frame}% end frame =end slide
+
+\section{How to insert pictures and videos}%specify the section name
+
+\begin{frame}% begin frame = begin slide
+\frametitle{Pics and vids}
+  \begin{textblock*}{12cm}(0.5cm,2cm) %\begin{textblock*}{LENGTH OF THE TEXTBOX}(DISTANCE FROM LEFT MARGIN,DISTANCE FROM TOP MARGIN)
+ \begin{enumerate}
+  \item<+-> Now the points come$^1$
+  \item<+-> one by one
+  \item<+-> by one
+ \end{enumerate}
+ \end{textblock*}
+
+\begin{textblock*}{0.5cm}(2cm,5.5cm) 
+\movie[height=0.1cm,width=0.1cm,externalviewer]{\includegraphics[width=3cm,height=3cm]{video.png}}{example.mp4} % just put in your video here
+\end{textblock*}
+ 
+\begin{textblock*}{4cm}(6cm,3.5cm) 
+ \begin{figure} % insert an image
+\includegraphics[width=2cm,keepaspectratio]{spire_logo.png}
+\caption{Only Picture} %give a caption
+ \end{figure}
+\end{textblock*}
+
+  \begin{textblock*}{12cm}(0.5cm,8.9cm)
+\textcolor{black}{\tiny{$^1$} Footnote 1}
+ \end{textblock*}
+\end{frame}% end frame =end slide
+
+
+\section{Conclusion}%specify the section name
+\begin{frame}% begin frame = begin slide
+\begin{center} % center the words
+ \textbf{THANK YOU} % make the text bold with \textbf
+\end{center}
+\end{frame}% begin frame = begin slide
+
+\end{document}

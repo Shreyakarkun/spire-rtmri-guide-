@@ -5,11 +5,13 @@ description: >-
   including rt-MRI fundamentals, the 10-subject dataset specifications, Air-Tissue
   Boundary (ATB) contours (C1, C2, C3) and anatomical landmarks (UL, LL, AVR, VEL,
   GLT_B), the MATLAB gui.m annotation workflow and video walkthrough, prior
-  internship reports and presentations, and SPIRE Lab rt-MRI journal/conference
-  publications. Use this skill whenever a user asks how rt-MRI works in this
-  lab, how to prepare or annotate data in the MATLAB GUI, what the dataset/MAT
-  schema contains, what previous interns did and found, or what papers/publications
-  SPIRE Lab has published on rt-MRI.
+  internship reports and presentations, SPIRE Lab rt-MRI journal/conference
+  publications, and official SPIRE Lab templates (posters, Beamer presentations,
+  and thesis/cover templates). Use this skill whenever a user asks how rt-MRI
+  works in this lab, how to prepare or annotate data in the MATLAB GUI, what the
+  dataset/MAT schema contains, what previous interns did and found, what
+  papers/publications SPIRE Lab has published on rt-MRI, or where to find/how
+  to use SPIRE Lab's poster, slide, and thesis templates.
 ---
 
 # SPIRE Lab rt-MRI Knowledge Base
@@ -28,6 +30,7 @@ Read **only** the reference file(s) needed for the user's question:
 | How to set up `Annotation-gui` folders, upload videos, use MATLAB `gui.m`, trace contours, place landmarks, save frames, or find steps/timestamps in the training video | [02_annotation_ui_and_video_guide.md](./references/02_annotation_ui_and_video_guide.md) |
 | Previous interns' projects, algorithms, MATLAB/Python pipelines, DTW/accuracy/p-value results, or where to find a specific report/PPT | [03_prior_intern_projects_index.md](./references/03_prior_intern_projects_index.md) |
 | Published SPIRE Lab journal & conference papers, authors, venues (Interspeech, ICASSP, ISSP, JASA, etc.), and paper titles | [04_publications.md](./references/04_publications.md) |
+| Official SPIRE Lab templates for conference posters (PPTX & LaTeX), Beamer presentations, and thesis/book covers (`.tex`, `.sty`, `.odp`) | [05_lab_templates.md](./references/05_lab_templates.md) |
 
 ## Privacy & Output Rules (CRITICAL)
 

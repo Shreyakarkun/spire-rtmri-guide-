@@ -10,6 +10,11 @@ An Antigravity plugin providing a structured Q&A knowledge base for **SPIRE Lab 
   - `02_annotation_ui_and_video_guide.md` — `Annotation-gui` folder layout, video upload naming conventions, and timestamped step-by-step walkthrough of the MATLAB `gui.m` annotation workflow.
   - `03_prior_intern_projects_index.md` — Structured summary of all prior intern reports & presentations (methods, datasets, metrics, results, and source titles).
   - `04_publications.md` — List of SPIRE Lab journal and conference publications on rt-MRI speech research.
+  - `05_lab_templates.md` — Guide to SPIRE Lab's poster, Beamer presentation, and thesis/cover templates.
+- **Bundled Templates** (`skills/rtmri-kb/resources/templates/`):
+  - `poster/` (`spire_pptx_poster_template.pptx` + LaTeX Beamer poster template & logos)
+  - `presentation/` (LaTeX Beamer slide template, logos, and sample `example.mp4`)
+  - `thesis/` (LaTeX thesis book templates + `.odp` cover designs)
 - **Bundled Media** (`skills/rtmri-kb/resources/demo_media/`):
   - `Annotation.mp4` — MATLAB `gui.m` annotation walkthrough video (`02:36`).
   - `Demo_video.mp4` and 9 sample midsagittal `.jpg` frames (`bat_sub001`–`bat_sub010`) showing how raw midsagittal rt-MRI looks across speakers and speech sequences.

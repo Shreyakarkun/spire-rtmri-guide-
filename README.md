@@ -24,4 +24,6 @@ An AI knowledge base and Antigravity plugin for **SPIRE Lab (IISc Bengaluru)** r
   - `skills/rtmri-kb/references/02_annotation_ui_and_video_guide.md` — `Annotation-gui` folder setup, pixel placement rules, and timestamped walkthrough of `Annotation.mp4`.
   - `skills/rtmri-kb/references/03_prior_intern_projects_index.md` — Summaries, methods, and results from prior intern reports and presentations.
   - `skills/rtmri-kb/references/04_publications.md` — SPIRE Lab journal and conference publications list.
+  - `skills/rtmri-kb/references/05_lab_templates.md` — Official SPIRE Lab poster, Beamer presentation, and thesis/cover templates.
   - `skills/rtmri-kb/resources/demo_media/` — `Annotation.mp4`, `Demo_video.mp4`, and 9 sample midsagittal `.jpg` frames.
+  - `skills/rtmri-kb/resources/templates/` — `poster/`, `presentation/`, and `thesis/` template files.

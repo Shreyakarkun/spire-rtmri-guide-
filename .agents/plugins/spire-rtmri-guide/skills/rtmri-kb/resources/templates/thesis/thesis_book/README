@@ -1,0 +1,8 @@
+
+1. first_page.tex : Generates the first page
+
+2. main_thesis.tex : the thesis content including first page
+
+3. book_cover.tex : Generates the book cover based on your design available in ./cover folder.
+
+4. One everything is finalized, after the reviewer's comments, merge the book_cover.pdf with the main thesis.pdf.
