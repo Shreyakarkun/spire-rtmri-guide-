@@ -1,0 +1,11 @@
+{
+  "name": "spire-rtmri-guide",
+  "displayName": "SPIRE Lab rt-MRI Guide",
+  "version": "1.0.0",
+  "description": "Q&A knowledge base for SPIRE Lab (IISc) real-time MRI (rt-MRI) speech research: dataset specs, MATLAB ATB contour & landmark annotation UI, video walkthrough, prior internship work, and lab publications.",
+  "suggestedPrompts": [
+    "How do I annotate contours C1, C2, C3 and landmarks in the MATLAB GUI?",
+    "What are the rt-MRI dataset specifications (subjects, resolution, FPS, folder layout)?",
+    "Summarize the previous rt-MRI internship projects and key findings in SPIRE Lab"
+  ]
+}
